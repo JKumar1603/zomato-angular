@@ -1,0 +1,36 @@
+.custom-navbar {
+  background: linear-gradient(90deg, #e23744, #ff5f6d);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+.navbar-brand {
+  font-size: 26px;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin: 0 4px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffe9e9 !important;
+  text-decoration: underline;
+}
+
+.dropdown-menu {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-item {
+  font-weight: 500;
+}
+
+.dropdown-item:hover {
+  background-color: #ffe7e9;
+  color: #e23744;
+}

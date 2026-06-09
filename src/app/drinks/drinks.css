@@ -1,0 +1,32 @@
+.food-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+}
+
+.food-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.food-content {
+  padding: 24px;
+}
+
+.food-content h4 {
+  font-weight: bold;
+}
+
+.food-content p {
+  color: #555;
+  font-weight: 500;
+}

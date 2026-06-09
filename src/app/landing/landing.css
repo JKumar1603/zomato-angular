@@ -1,0 +1,203 @@
+.landing-page {
+  background: #fff8f8;
+}
+
+.food-slider {
+  width: 100%;
+  height: 460px;
+  overflow: hidden;
+}
+
+.carousel-inner {
+  height: 460px;
+}
+
+.carousel-item {
+  height: 460px;
+  position: relative;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.slider-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0.25),
+    rgba(0, 0, 0, 0.45)
+  );
+}
+
+.slider-caption {
+  z-index: 2;
+  bottom: 80px;
+}
+
+.slider-caption h1 {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: white;
+  text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+.slider-caption p {
+  font-size: 20px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 20px;
+  text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+.slider-caption .btn {
+  border-radius: 30px;
+  font-weight: 600;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 42px;
+  height: 42px;
+  background-size: 70%;
+  background-color: rgba(0, 0, 0, 0.35);
+  border-radius: 50%;
+}
+
+.carousel-indicators {
+  bottom: 15px;
+  z-index: 3;
+}
+
+.carousel-indicators button {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.category-section {
+  padding-top: 55px;
+  padding-bottom: 60px;
+}
+
+.landing-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.landing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.landing-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.landing-card-content {
+  padding: 24px;
+}
+
+.landing-card-content h4 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.landing-card-content p {
+  color: #666;
+  margin-bottom: 18px;
+}
+
+.landing-card-content .btn {
+  border-radius: 25px;
+  padding: 8px 22px;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .food-slider {
+    height: 400px;
+  }
+
+  .carousel-inner {
+    height: 400px;
+  }
+
+  .carousel-item {
+    height: 400px;
+  }
+
+  .carousel-item img {
+    height: 400px;
+  }
+
+  .slider-caption {
+    bottom: 65px;
+  }
+
+  .slider-caption h1 {
+    font-size: 36px;
+  }
+
+  .slider-caption p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .food-slider {
+    height: 330px;
+  }
+
+  .carousel-inner {
+    height: 330px;
+  }
+
+  .carousel-item {
+    height: 330px;
+  }
+
+  .carousel-item img {
+    height: 330px;
+  }
+
+  .slider-caption {
+    bottom: 50px;
+  }
+
+  .slider-caption h1 {
+    font-size: 25px;
+  }
+
+  .slider-caption p {
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+
+  .slider-caption .btn {
+    padding: 7px 18px;
+    font-size: 14px;
+  }
+
+  .landing-card img {
+    height: 190px;
+  }
+}

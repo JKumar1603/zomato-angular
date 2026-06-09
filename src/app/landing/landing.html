@@ -1,0 +1,206 @@
+<section class="landing-page">
+
+  <div
+    id="foodCarousel"
+    class="carousel slide carousel-fade food-slider"
+    data-bs-ride="carousel"
+    data-bs-interval="3000"
+  >
+
+    <div class="carousel-indicators">
+      <button
+        type="button"
+        data-bs-target="#foodCarousel"
+        data-bs-slide-to="0"
+        class="active"
+        aria-current="true"
+        aria-label="Slide 1">
+      </button>
+
+      <button
+        type="button"
+        data-bs-target="#foodCarousel"
+        data-bs-slide-to="1"
+        aria-label="Slide 2">
+      </button>
+
+      <button
+        type="button"
+        data-bs-target="#foodCarousel"
+        data-bs-slide-to="2"
+        aria-label="Slide 3">
+      </button>
+
+      <button
+        type="button"
+        data-bs-target="#foodCarousel"
+        data-bs-slide-to="3"
+        aria-label="Slide 4">
+      </button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img
+          src="https://images.pexels.com/photos/1566837/pexels-photo-1566837.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+          class="d-block w-100"
+          alt="Pizza"
+        >
+
+        <div class="slider-overlay"></div>
+
+        <div class="carousel-caption slider-caption">
+          <h1>Delicious Pizza</h1>
+          <p>Fresh and hot everyday</p>
+          <a routerLink="/home" class="btn btn-danger px-4 py-2">
+            Order Now
+          </a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img
+          src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+          class="d-block w-100"
+          alt="Veg Food"
+        >
+
+        <div class="slider-overlay"></div>
+
+        <div class="carousel-caption slider-caption">
+          <h1>Healthy Veg Meals</h1>
+          <p>Fresh vegetables and tasty dishes</p>
+          <a routerLink="/veg" class="btn btn-success px-4 py-2">
+            View Veg
+          </a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img
+          src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+          class="d-block w-100"
+          alt="Non Veg Food"
+        >
+
+        <div class="slider-overlay"></div>
+
+        <div class="carousel-caption slider-caption">
+          <h1>Spicy Non Veg Food</h1>
+          <p>Hot, tasty and full of flavour</p>
+          <a routerLink="/nonveg" class="btn btn-danger px-4 py-2">
+            View Non Veg
+          </a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img
+          src="https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+          class="d-block w-100"
+          alt="Drinks"
+        >
+
+        <div class="slider-overlay"></div>
+
+        <div class="carousel-caption slider-caption">
+          <h1>Cool Refreshing Drinks</h1>
+          <p>Juices, coffee and fresh beverages</p>
+          <a routerLink="/drinks" class="btn btn-primary px-4 py-2">
+            View Drinks
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#foodCarousel"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#foodCarousel"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+
+  <div class="container category-section">
+
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Explore Our Food Categories</h2>
+      <p class="text-muted">
+        Select your favourite category and enjoy delicious food.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="landing-card">
+          <img
+            src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800"
+            alt="Veg Food"
+          >
+
+          <div class="landing-card-content">
+            <h4>Veg Food</h4>
+            <p>Fresh and healthy vegetarian dishes.</p>
+            <a routerLink="/veg" class="btn btn-success">
+              View Veg
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="landing-card">
+          <img
+            src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800"
+            alt="Non Veg Food"
+          >
+
+          <div class="landing-card-content">
+            <h4>Non Veg Food</h4>
+            <p>Spicy and delicious non-veg meals.</p>
+            <a routerLink="/nonveg" class="btn btn-danger">
+              View Non Veg
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="landing-card">
+          <img
+            src="https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800"
+            alt="Drinks"
+          >
+
+          <div class="landing-card-content">
+            <h4>Drinks</h4>
+            <p>Cool drinks, juices and beverages.</p>
+            <a routerLink="/drinks" class="btn btn-primary">
+              View Drinks
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
